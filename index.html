@@ -230,4 +230,15 @@ supabaseClient.auth.onAuthStateChange((_event,session)=>{setTimeout(()=>setAuthe
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeCreate();closeSettings()}});
 for(const id of ['createOverlay','settingsOverlay']){const el=document.getElementById(id);if(el)el.addEventListener('click',e=>{if(e.target===el){if(id==='createOverlay')closeCreate();else closeSettings()}})}
 </script>
+ 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("SALONE SOUND app ready"))
+      .catch(error => console.error("Service worker error:", error));
+  });
+}
+</script>
+ 
 </body></html>
