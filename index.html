@@ -689,7 +689,7 @@ function privacy(){
  d.append(make('h2','','Privacy and Rules'));
  [['What we keep','Your email, name and profile picture, and what you add: songs, videos, playlists, likes, follows, comments, shares, plays and reports.'],
  ['Why','To run your account and the app. Profiles, uploads and comments can be seen by other users.'],
- ['Services we use','Supabase stores the data and GitHub hosts the app. Google sign-in, YouTube videos and Google Fonts are provided by Google.'],
+ ['Services we use','Google sign-in, YouTube videos and Google Fonts are provided by Google.'],
  ['Rules','Upload only music and videos that you own or have permission to share. No insults, hate or sexual content. We may remove content or accounts that break these rules.'],
  ['Delete your data','To have your account or content deleted, contact us on +232 78 241571.']].forEach(([h,t])=>d.append(make('h3','',h),make('p','',t)));
  d.append(btn('gold-btn','Close',()=>d.close()));d.onclose=()=>d.remove();document.body.append(d);d.showModal();
